@@ -311,8 +311,8 @@ namespace EconomicAnalysisBot
         private static BotConfig LoadConfiguration()
         {
             // Получаем настройки из переменных окружения
-            var telegramToken = Environment.GetEnvironmentVariable("7378037687:AAFieOAd_dsV1IeewGL1AucOqau0pnBa8_s");
-            var deepSeekKey = Environment.GetEnvironmentVariable("sk-913afb3bbc574f028e05011ef6d13f7e");
+            var telegramToken = Environment.GetEnvironmentVariable("тут токен от ТГ бота");
+            var deepSeekKey = Environment.GetEnvironmentVariable("Тут токен от апи дипсика");
 
             // Если переменные окружения не установлены, запрашиваем у пользователя
             if (string.IsNullOrEmpty(telegramToken))
